@@ -1,0 +1,15 @@
+{
+  "consumer": "Ana Example",
+  "company": "Loja Exemplo Ltd.",
+  "product": "Wireless headphones X200",
+  "purchase_date": "2026-11-02",
+  "amount": 349.9,
+  "issue": "The left earbud stopped working after three weeks and support closed the ticket without a repair.",
+  "desired_resolution": "Repair, replacement or full refund",
+  "evidence": [
+    "invoice 12345",
+    "ticket 7781",
+    "photos of the defect"
+  ],
+  "prior_attempts": 2
+}
